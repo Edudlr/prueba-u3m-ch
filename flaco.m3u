@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TNHD" tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="General",TN HD
+http://playrelay207.chsistemas.ar:8088/Live/jonqalfrink5v74mg2os1m4iaf/tnhd1_default.m3u8
+#EXTINF:-1 tvg-id="eltrecetv" tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="General",Canal 13
+http://playrelay207.chsistemas.ar:8088/Live/jonqalfrink5v74mg2os1m4iaf/eltrecehd_default.m3u8
+#EXTINF:-1 tvg-id="America" tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="General",Canal America
+http://playrelay207.chsistemas.ar:8088/Live/jonqalfrink5v74mg2os1m4iaf/local-americastv_default.m3u8
+#EXTINF:-1 tvg-id="Canal 11 Salta" tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="General",Canal 11 Salta
+http://playrelay207.chsistemas.ar:8088/Live/jonqalfrink5v74mg2os1m4iaf/cn11salta.playlist.m3u8
+#EXTINF:-1 tvg-id="ESPN" tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="General",ESPN
+http://playrelay207.chsistemas.ar:8088/Live/jonqalfrink5v74mg2os1m4iaf/espn_default.m3u8
+#EXTINF:-1 tvg-id="TYC" tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="General",TYC Sport
+http://playrelay207.chsistemas.ar:8088/Live/jonqalfrink5v74mg2os1m4iaf/local-canaltycs_default.m3u8
+#EXTINF:-1 tvg-id="FOX SPORT" tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="General",FOX SPORT
+http://playrelay207.chsistemas.ar:8088/Live/jonqalfrink5v74mg2os1m4iaf/local-canalfoxs_default.m3u8
+#EXTINF:-1 tvg-id="TNT" tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="General",TNT
+http://playrelay207.chsistemas.ar:8088/Live/jonqalfrink5v74mg2os1m4iaf/local-canaltnt_default.m3u8
